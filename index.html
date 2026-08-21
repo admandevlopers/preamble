@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USF India - Preamble</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin: 0; 
+            padding: 20px; 
+            background: linear-gradient(180deg, #b0c4de 0%, #e6f2ff 100%); 
+            color: #2c3e50; 
+            min-height: 100vh;
+        }
+        .site-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        header {
+            background-color: #ffffff;
+            padding: 15px 25px;
+            border: 1px solid #ced4da;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+        header h1 { margin: 0; font-size: 1.8rem; color: #2c5282; font-weight: 500; }
+        .banner-container {
+            width: 100%;
+            height: 320px;
+            border-radius: 6px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            border: 1px solid #ced4da;
+        }
+        .banner-img { width: 100%; height: 100%; object-fit: cover; }
+        .content-grid { display: grid; grid-template-columns: 240px 1fr; gap: 20px; align-items: start; }
+        .sidebar { display: flex; flex-direction: column; gap: 10px; }
+        .nav-btn {
+            display: block;
+            width: 100%;
+            padding: 12px 15px;
+            text-align: left;
+            border-radius: 6px;
+            border: 1px solid #3182ce;
+            background-color: #4a90e2;
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+        .nav-btn:hover { background-color: #357abd; }
+        .nav-btn.active { background-color: #ffffff; color: #2c5282; border: 1px solid #ced4da; font-weight: bold; }
+        .main-card { background: #ffffff; border: 1px solid #ced4da; border-radius: 6px; padding: 40px; display: flex; flex-direction: column; gap: 15px; line-height: 1.6; }
+        
+        /* Typography Layout Styles */
+        .main-card h2 { margin: 0 0 10px 0; font-size: 1.5rem; color: #2c5282; border-bottom: 2px solid #e6f2ff; padding-bottom: 10px; }
+        .main-card h3 { margin: 20px 0 5px 0; font-size: 1.15rem; color: #2d3748; }
+        .main-card p { margin: 0 0 15px 0; font-size: 1.05rem; color: #4a5568; }
+        .charter-list { margin: 0; padding-left: 20px; list-style-type: disc; }
+        .charter-list li { margin-bottom: 12px; font-size: 1.05rem; color: #4a5568; }
+        .bold-lead { font-weight: bold; color: #2d3748; }
+
+        @media (max-width: 768px) {
+            .content-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="site-wrapper">
+        <header><h1>United Students Foundation USF</h1></header>
+        <div class="banner-container">
+            <img class="banner-img" src="images/banner.jpg" onerror="this.src='https://unsplash.com'" alt="Banner">
+        </div>
+        <div class="content-grid">
+            
+            <!-- Left Side Navbar (Paste your URLs inside the href="" fields later) -->
+            <nav class="sidebar">
+                <a href="#" class="nav-btn">Home page</a>
+                <a href="#" class="nav-btn">More</a>
+                <a href="#" class="nav-btn">Contact page</a>
+                <a href="#" class="nav-btn active">Preamble</a>
+            </nav>
+
+            <!-- Main Content Area -->
+            <main class="main-card">
+                <h2>Preamble</h2>
+                <p>We, the members of the United Students Foundation, determined to promote unity, mutual support, and academic success within our school, hereby establish these Charter Rules.</p>
+
+                <h3>Article I: Purposes & Principles</h3>
+                <ul class="charter-list">
+                    <li><span class="bold-lead">Sovereign Equality:</span> Every student member has an equal voice, regardless of grade level or background.</li>
+                    <li><span class="bold-lead">Peaceful Coexistence:</span> Disagreements must be settled through calm discussion and mediation, never through conflict or exclusion.</li>
+                    <li><span class="bold-lead">Universal Respect:</span> Members shall honor the rights and dignity of every classmate.</li>
+                </ul>
+
+                <h3>Article II: Membership & Delegations</h3>
+                <ul class="charter-list">
+                    <li><span class="bold-lead">Open Membership:</span> Any student in good standing who agrees to this Charter may join as a Student Delegate.</li>
+                    <li><span class="bold-lead">Active Representation:</span> Delegates are expected to attend General Assembly meetings and represent their classes with integrity.</li>
+                </ul>
+
+                <h3>Article III: The Student Security Council</h3>
+                <ul class="charter-list">
+                    <li><span class="bold-lead">Leadership Role:</span> Elected student officers (President, Vice-President, Secretary) serve as the Security Council to maintain order and guide projects.</li>
+                    <li><span class="bold-lead">Resolutions:</span> Decisions regarding major events require a majority vote by the council.</li>
+                </ul>
+
+                <h3>Article IV: Collective Action & Goodwill</h3>
+                <ul class="charter-list">
+                    <li><span class="bold-lead">Humanitarian Support:</span> Members will organize student-led study groups and support initiatives to help classmates in need.</li>
+                    <li><span class="bold-lead">Sanctions:</span> Delegates who repeatedly break school rules face temporary suspension from foundation activities.</li>
+                </ul>
+
+                <h3>Article V: The General Assembly</h3>
+                <ul class="charter-list">
+                    <li><span class="bold-lead">Annual Summit:</span> A full assembly of all Student Delegates shall convene at least once per term to vote on major foundation initiatives.</li>
+                    <li><span class="bold-lead">Voting Rights:</span> Each Delegate holds one vote. Decisions shall be passed by a simple majority.</li>
+                </ul>
+
+                <h3>Article VI: Academic & Cultural Secretariat</h3>
+                <ul class="charter-list">
+                    <li><span class="bold-lead">Project Committees:</span> Dedicated committees manage specific programs under the guidance of appointed Committee Chairs.</li>
+                    <li><span class="bold-lead">Cultural Exchange:</span> The Secretariat shall promote events that celebrate student diversity and foster creativity.</li>
+                </ul>
+
+                <h3>Article VII: Diplomatic Immunity & Safe Spaces</h3>
+                <ul class="charter-list">
+                    <li><span class="bold-lead">Safe Communication:</span> The foundation provides a protected environment where all delegates can share structural feedback and peer concerns safely without fear of judgment.</li>
+                </ul>
+            </main>
+
+        </div>
+    </div>
+</body>
+</html>
+
